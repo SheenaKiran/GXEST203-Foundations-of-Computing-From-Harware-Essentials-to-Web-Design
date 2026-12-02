@@ -1,23 +1,443 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Foundations of Computing | CE Aranmula</title><link rel="stylesheet" href="style.css"></head><body>
-<div class="top"><span>Department of Computer Science and Engineering</span><span>B.Tech 2024 Scheme • S2</span></div>
-<header class="head"><div class="brand"><div class="logo">CSE</div><div><h1>Foundations of Computing</h1><p>From Hardware Essentials to Web Design</p><p>College of Engineering Aranmula</p></div></div><span class="code">GXEST203 • 3 Credits • Theory</span></header>
-<nav class="nav"><a href="index.html">Dashboard</a><a href="Syllabus/Syllabus.pdf" target="_blank">Syllabus</a><a href="#modules">Modules</a><a href="#assessment">Assessment</a><a href="#practice">Practice</a><a href="#pyq">PYQs</a><a href="#resources">Resources</a></nav>
-<main class="main">
-<section class="hero"><div class="panel"><h2>Course Learning Dashboard</h2><p class="muted">A single place for syllabus, lecture materials, practice, assignments, previous-year questions and learning resources.</p><div class="quick"><a class="btn" href="Syllabus/Syllabus.pdf">Open Official Syllabus</a><a class="btn alt" href="#modules">Explore Modules</a></div></div>
-<div class="panel"><div class="stats"><div class="stat"><strong>4</strong><span>Modules</span></div><div class="stat"><strong>36</strong><span>Contact Hours</span></div><div class="stat"><strong>40</strong><span>CIE Marks</span></div><div class="stat"><strong>60</strong><span>ESE Marks</span></div></div></div></section>
-<section class="panel"><h2>Course Objectives</h2><div class="notice">Understand fundamental IT infrastructure including computing systems, peripherals, operating systems and networking, and develop the capability to build and deploy simple and dynamic websites.</div></section>
-<div id="modules" class="section"><div><h2>Learning Modules</h2><p>Select a module for topic-wise learning materials.</p></div></div>
-<div class="mods">
-<div class="mod"><span class="tag">MODULE 1 • 9 HOURS</span><h3>Computer Hardware</h3><p>CPU, memory hierarchy, motherboard, peripherals, storage, I/O communication, interface cards, buses, firmware and boot process.</p><div class="actions"><a class="btn" href="modules/module1.html">Open Module</a><a class="btn alt" href="ppts/module1/">Materials</a></div></div>
-<div class="mod"><span class="tag">MODULE 2 • 9 HOURS</span><h3>Data Representation & CPU Architecture</h3><p>Binary, integer representation, storage units, ASCII, Unicode, ALU, registers, control unit, instruction format and fetch-execute cycle.</p><div class="actions"><a class="btn" href="modules/module2.html">Open Module</a><a class="btn alt" href="ppts/module2/">Materials</a></div></div>
-<div class="mod"><span class="tag">MODULE 3 • 9 HOURS</span><h3>Operating Systems & Communications</h3><p>Operating systems, Linux/Windows commands, bash, networks, IP, DHCP, NAT, DNS, VPN, routers, security, Internet, WWW and web servers.</p><div class="actions"><a class="btn" href="modules/module3.html">Open Module</a><a class="btn alt" href="ppts/module3/">Materials</a></div></div>
-<div class="mod"><span class="tag">MODULE 4 • 9 HOURS</span><h3>Web Design</h3><p>HTML, CSS, JavaScript, web content delivery, HTML/XHTML connections, stylesheets and JavaScript.</p><div class="actions"><a class="btn" href="modules/module4.html">Open Module</a><a class="btn alt" href="ppts/module4/">Materials</a></div></div>
-</div>
-<section id="assessment" class="panel" style="margin-top:26px"><div class="section"><div><h2>Assessment & Course Outcomes</h2><p>As specified in the uploaded syllabus.</p></div></div>
-<div class="table"><table><tr><th>Component</th><th>Marks</th></tr><tr><td>Attendance</td><td>5</td></tr><tr><td>Assignment / Microproject</td><td>15</td></tr><tr><td>Internal Examination 1</td><td>10</td></tr><tr><td>Internal Examination 2</td><td>10</td></tr><tr><th>CIE</th><th>40</th></tr><tr><th>ESE</th><th>60</th></tr></table></div>
-<div class="table" style="margin-top:14px"><table><tr><th>CO</th><th>Outcome</th><th>KL</th></tr><tr><td>CO1</td><td>Identify the fundamental components and the working of an IT environment.</td><td>K2</td></tr><tr><td>CO2</td><td>Explain data representations, CPU architectures, and basic computer functioning.</td><td>K2</td></tr><tr><td>CO3</td><td>Explain operating systems, computer network architecture, and necessary protocols.</td><td>K2</td></tr><tr><td>CO4</td><td>Develop simple interactive web pages and validate inputs.</td><td>K3</td></tr></table></div></section>
-<div id="practice" class="section"><div><h2>Practice & Activities</h2><p>Use these areas for continuous learning.</p></div></div>
-<div class="grid3"><div class="card"><h3>📝 Quizzes</h3><p>Module-wise practice and self-assessment.</p><a class="btn" href="quizzes/quiz1.html">Start Quiz</a></div><div class="card"><h3>📌 Assignments</h3><p>Assignment and microproject activities.</p><a class="btn" href="assignments/assignment1.html">View</a></div><div class="card"><h3>📄 Previous Questions</h3><p>Practice with university-style questions.</p><a class="btn" href="#pyq">Open PYQs</a></div></div>
-<section id="pyq" class="panel" style="margin-top:25px"><div class="section"><div><h2>Previous-Year Question Papers</h2><p>Replace placeholders with actual papers.</p></div></div><div class="grid3"><div class="card"><h3>2026</h3><a class="btn" href="question-papers/2026.pdf">Open</a></div><div class="card"><h3>2025</h3><a class="btn" href="question-papers/2025.pdf">Open</a></div><div class="card"><h3>2024</h3><a class="btn" href="question-papers/2024.pdf">Open</a></div></div></section>
-<section id="resources" class="panel"><div class="section"><div><h2>Learning Resources</h2><p>Books and online resources from the syllabus.</p></div></div><a class="btn" href="resources/useful-links.html">Open Resource Library</a></section>
-</main><footer class="footer"><div><strong>Foundations of Computing</strong><p>Department of Computer Science and Engineering<br>College of Engineering Aranmula</p></div><div><strong>Course Code</strong><p>GXEST203<br>B.Tech 2024 Scheme • S2</p></div></footer></body></html>
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Foundations of Computing | CE Aranmula</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Top Information Bar -->
+    <div class="top">
+        <span>Department of Computer Science and Engineering</span>
+        <span>B.Tech 2024 Scheme • S2</span>
+    </div>
+
+    <!-- Header -->
+    <header class="head">
+        <div class="brand">
+            <div class="logo">CSE</div>
+
+            <div>
+                <h1>Foundations of Computing</h1>
+                <p>From Hardware Essentials to Web Design</p>
+                <p>College of Engineering Aranmula</p>
+            </div>
+        </div>
+
+        <span class="code">GXEST203 • 3 Credits • Theory</span>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <a href="index.html">Dashboard</a>
+        <a href="./Syllabus/Syllabus.pdf" target="_blank">Syllabus</a>
+        <a href="#modules">Modules</a>
+        <a href="#assessment">Assessment</a>
+        <a href="#practice">Practice</a>
+        <a href="#pyq">PYQs</a>
+        <a href="#resources">Resources</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main">
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <div class="panel">
+                <h2>Course Learning Dashboard</h2>
+
+                <p class="muted">
+                    A single place for syllabus, lecture materials, practice,
+                    assignments, previous-year questions and learning resources.
+                </p>
+
+                <div class="quick">
+                    <a class="btn"
+                       href="./Syllabus/Syllabus.pdf"
+                       target="_blank">
+                        Open Official Syllabus
+                    </a>
+
+                    <a class="btn alt" href="#modules">
+                        Explore Modules
+                    </a>
+                </div>
+            </div>
+
+            <div class="panel">
+                <div class="stats">
+
+                    <div class="stat">
+                        <strong>4</strong>
+                        <span>Modules</span>
+                    </div>
+
+                    <div class="stat">
+                        <strong>36</strong>
+                        <span>Contact Hours</span>
+                    </div>
+
+                    <div class="stat">
+                        <strong>40</strong>
+                        <span>CIE Marks</span>
+                    </div>
+
+                    <div class="stat">
+                        <strong>60</strong>
+                        <span>ESE Marks</span>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Course Objectives -->
+        <section class="panel">
+            <h2>Course Objectives</h2>
+
+            <div class="notice">
+                Understand fundamental IT infrastructure including computing
+                systems, peripherals, operating systems and networking, and
+                develop the capability to build and deploy simple and dynamic
+                websites.
+            </div>
+        </section>
+
+        <!-- Learning Modules Heading -->
+        <div id="modules" class="section">
+            <div>
+                <h2>Learning Modules</h2>
+                <p>Select a module for topic-wise learning materials.</p>
+            </div>
+        </div>
+
+        <!-- Modules -->
+        <div class="mods">
+
+            <!-- Module 1 -->
+            <div class="mod">
+                <span class="tag">MODULE 1 • 9 HOURS</span>
+
+                <h3>Computer Hardware</h3>
+
+                <p>
+                    CPU, memory hierarchy, motherboard, peripherals, storage,
+                    I/O communication, interface cards, buses, firmware and
+                    boot process.
+                </p>
+
+                <div class="actions">
+                    <a class="btn" href="modules/module1.html">
+                        Open Module
+                    </a>
+
+                    <a class="btn alt" href="ppts/module1/">
+                        Materials
+                    </a>
+                </div>
+            </div>
+
+            <!-- Module 2 -->
+            <div class="mod">
+                <span class="tag">MODULE 2 • 9 HOURS</span>
+
+                <h3>Data Representation & CPU Architecture</h3>
+
+                <p>
+                    Binary, integer representation, storage units, ASCII,
+                    Unicode, ALU, registers, control unit, instruction format
+                    and fetch-execute cycle.
+                </p>
+
+                <div class="actions">
+                    <a class="btn" href="modules/module2.html">
+                        Open Module
+                    </a>
+
+                    <a class="btn alt" href="ppts/module2/">
+                        Materials
+                    </a>
+                </div>
+            </div>
+
+            <!-- Module 3 -->
+            <div class="mod">
+                <span class="tag">MODULE 3 • 9 HOURS</span>
+
+                <h3>Operating Systems & Communications</h3>
+
+                <p>
+                    Operating systems, Linux/Windows commands, bash, networks,
+                    IP, DHCP, NAT, DNS, VPN, routers, security, Internet,
+                    WWW and web servers.
+                </p>
+
+                <div class="actions">
+                    <a class="btn" href="modules/module3.html">
+                        Open Module
+                    </a>
+
+                    <a class="btn alt" href="ppts/module3/">
+                        Materials
+                    </a>
+                </div>
+            </div>
+
+            <!-- Module 4 -->
+            <div class="mod">
+                <span class="tag">MODULE 4 • 9 HOURS</span>
+
+                <h3>Web Design</h3>
+
+                <p>
+                    HTML, CSS, JavaScript, web content delivery, HTML/XHTML
+                    connections, stylesheets and JavaScript.
+                </p>
+
+                <div class="actions">
+                    <a class="btn" href="modules/module4.html">
+                        Open Module
+                    </a>
+
+                    <a class="btn alt" href="ppts/module4/">
+                        Materials
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Assessment and Course Outcomes -->
+        <section id="assessment" class="panel" style="margin-top: 26px">
+
+            <div class="section">
+                <div>
+                    <h2>Assessment & Course Outcomes</h2>
+                    <p>As specified in the uploaded syllabus.</p>
+                </div>
+            </div>
+
+            <!-- Assessment Marks -->
+            <div class="table">
+                <table>
+                    <tr>
+                        <th>Component</th>
+                        <th>Marks</th>
+                    </tr>
+
+                    <tr>
+                        <td>Attendance</td>
+                        <td>5</td>
+                    </tr>
+
+                    <tr>
+                        <td>Assignment / Microproject</td>
+                        <td>15</td>
+                    </tr>
+
+                    <tr>
+                        <td>Internal Examination 1</td>
+                        <td>10</td>
+                    </tr>
+
+                    <tr>
+                        <td>Internal Examination 2</td>
+                        <td>10</td>
+                    </tr>
+
+                    <tr>
+                        <th>CIE</th>
+                        <th>40</th>
+                    </tr>
+
+                    <tr>
+                        <th>ESE</th>
+                        <th>60</th>
+                    </tr>
+                </table>
+            </div>
+
+            <!-- Course Outcomes -->
+            <div class="table" style="margin-top: 14px">
+                <table>
+                    <tr>
+                        <th>CO</th>
+                        <th>Outcome</th>
+                        <th>KL</th>
+                    </tr>
+
+                    <tr>
+                        <td>CO1</td>
+                        <td>
+                            Identify the fundamental components and the
+                            working of an IT environment.
+                        </td>
+                        <td>K2</td>
+                    </tr>
+
+                    <tr>
+                        <td>CO2</td>
+                        <td>
+                            Explain data representations, CPU architectures,
+                            and basic computer functioning.
+                        </td>
+                        <td>K2</td>
+                    </tr>
+
+                    <tr>
+                        <td>CO3</td>
+                        <td>
+                            Explain operating systems, computer network
+                            architecture, and necessary protocols.
+                        </td>
+                        <td>K2</td>
+                    </tr>
+
+                    <tr>
+                        <td>CO4</td>
+                        <td>
+                            Develop simple interactive web pages and
+                            validate inputs.
+                        </td>
+                        <td>K3</td>
+                    </tr>
+                </table>
+            </div>
+
+        </section>
+
+        <!-- Practice Section -->
+        <div id="practice" class="section">
+            <div>
+                <h2>Practice & Activities</h2>
+                <p>Use these areas for continuous learning.</p>
+            </div>
+        </div>
+
+        <div class="grid3">
+
+            <!-- Quizzes -->
+            <div class="card">
+                <h3>📝 Quizzes</h3>
+
+                <p>Module-wise practice and self-assessment.</p>
+
+                <a class="btn" href="quizzes/quiz1.html">
+                    Start Quiz
+                </a>
+            </div>
+
+            <!-- Assignments -->
+            <div class="card">
+                <h3>📌 Assignments</h3>
+
+                <p>Assignment and microproject activities.</p>
+
+                <a class="btn" href="assignments/assignment1.html">
+                    View
+                </a>
+            </div>
+
+            <!-- Previous Questions -->
+            <div class="card">
+                <h3>📄 Previous Questions</h3>
+
+                <p>Practice with university-style questions.</p>
+
+                <a class="btn" href="#pyq">
+                    Open PYQs
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Previous-Year Question Papers -->
+        <section id="pyq" class="panel" style="margin-top: 25px">
+
+            <div class="section">
+                <div>
+                    <h2>Previous-Year Question Papers</h2>
+                    <p>Replace placeholders with actual papers.</p>
+                </div>
+            </div>
+
+            <div class="grid3">
+
+                <div class="card">
+                    <h3>2026</h3>
+                    <a class="btn" href="question-papers/2026.pdf">
+                        Open
+                    </a>
+                </div>
+
+                <div class="card">
+                    <h3>2025</h3>
+                    <a class="btn" href="question-papers/2025.pdf">
+                        Open
+                    </a>
+                </div>
+
+                <div class="card">
+                    <h3>2024</h3>
+                    <a class="btn" href="question-papers/2024.pdf">
+                        Open
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Learning Resources -->
+        <section id="resources" class="panel">
+
+            <div class="section">
+                <div>
+                    <h2>Learning Resources</h2>
+                    <p>Books and online resources from the syllabus.</p>
+                </div>
+            </div>
+
+            <a class="btn" href="resources/useful-links.html">
+                Open Resource Library
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div>
+            <strong>Foundations of Computing</strong>
+
+            <p>
+                Department of Computer Science and Engineering<br>
+                College of Engineering Aranmula
+            </p>
+        </div>
+
+        <div>
+            <strong>Course Code</strong>
+
+            <p>
+                GXEST203<br>
+                B.Tech 2024 Scheme • S2
+            </p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
+```
