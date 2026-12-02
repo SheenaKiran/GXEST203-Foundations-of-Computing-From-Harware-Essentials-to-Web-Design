@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quiz 3</title><link rel="stylesheet" href="../style.css"></head>
+<body><header class="head"><div class="brand"><div class="logo">Q3</div><div><h1>Module 3 Quiz</h1><p>Foundations of Computing</p></div></div></header>
+<nav class="nav"><a href="../index.html">Dashboard</a><a href="../modules/module3.html">Module 3</a></nav>
+<main class="main"><section class="panel"><h2>Interactive Quiz</h2><div id="result" class="notice">Answer all questions and submit.</div></section>
+<div class="grid3"><div class="card"><h3>Question 1</h3><p><strong>Which service translates domain names to IP addresses?</strong></p><label><input type="radio" name="q0" value="0"> DHCP</label><br><label><input type="radio" name="q0" value="1"> DNS</label><br><label><input type="radio" name="q0" value="2"> NAT</label><br><label><input type="radio" name="q0" value="3"> VPN</label><br></div><div class="card"><h3>Question 2</h3><p><strong>Which service dynamically provides IP configuration?</strong></p><label><input type="radio" name="q1" value="0"> DNS</label><br><label><input type="radio" name="q1" value="1"> DHCP</label><br><label><input type="radio" name="q1" value="2"> HTML</label><br><label><input type="radio" name="q1" value="3"> Bash</label><br></div><div class="card"><h3>Question 3</h3><p><strong>Which device connects different networks?</strong></p><label><input type="radio" name="q2" value="0"> Switch</label><br><label><input type="radio" name="q2" value="1"> Router</label><br><label><input type="radio" name="q2" value="2"> Keyboard</label><br><label><input type="radio" name="q2" value="3"> Monitor</label><br></div></div><p><button class="btn" onclick="grade()">Submit Quiz</button></p></main>
+<script>
+const answers=[1, 1, 1];
+function grade(){
+ let score=0;
+ answers.forEach((a,i)=>{let x=document.querySelector('input[name=q'+i+']:checked');if(x && Number(x.value)===a)score++;});
+ document.getElementById('result').innerHTML='<strong>Score: '+score+'/'+answers.length+'</strong> ('+Math.round(score/answers.length*100)+'%)';
+}
+</script></body></html>

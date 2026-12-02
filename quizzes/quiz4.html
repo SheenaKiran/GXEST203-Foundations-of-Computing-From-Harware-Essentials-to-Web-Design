@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quiz 4</title><link rel="stylesheet" href="../style.css"></head>
+<body><header class="head"><div class="brand"><div class="logo">Q4</div><div><h1>Module 4 Quiz</h1><p>Foundations of Computing</p></div></div></header>
+<nav class="nav"><a href="../index.html">Dashboard</a><a href="../modules/module4.html">Module 4</a></nav>
+<main class="main"><section class="panel"><h2>Interactive Quiz</h2><div id="result" class="notice">Answer all questions and submit.</div></section>
+<div class="grid3"><div class="card"><h3>Question 1</h3><p><strong>Which language defines web-page structure?</strong></p><label><input type="radio" name="q0" value="0"> CSS</label><br><label><input type="radio" name="q0" value="1"> HTML</label><br><label><input type="radio" name="q0" value="2"> JavaScript</label><br><label><input type="radio" name="q0" value="3"> SQL</label><br></div><div class="card"><h3>Question 2</h3><p><strong>Which technology styles HTML pages?</strong></p><label><input type="radio" name="q1" value="0"> CSS</label><br><label><input type="radio" name="q1" value="1"> DNS</label><br><label><input type="radio" name="q1" value="2"> DHCP</label><br><label><input type="radio" name="q1" value="3"> Bash</label><br></div><div class="card"><h3>Question 3</h3><p><strong>Which technology adds scripting/interactivity?</strong></p><label><input type="radio" name="q2" value="0"> HTML</label><br><label><input type="radio" name="q2" value="1"> CSS</label><br><label><input type="radio" name="q2" value="2"> JavaScript</label><br><label><input type="radio" name="q2" value="3"> BIOS</label><br></div></div><p><button class="btn" onclick="grade()">Submit Quiz</button></p></main>
+<script>
+const answers=[1, 0, 2];
+function grade(){
+ let score=0;
+ answers.forEach((a,i)=>{let x=document.querySelector('input[name=q'+i+']:checked');if(x && Number(x.value)===a)score++;});
+ document.getElementById('result').innerHTML='<strong>Score: '+score+'/'+answers.length+'</strong> ('+Math.round(score/answers.length*100)+'%)';
+}
+</script></body></html>

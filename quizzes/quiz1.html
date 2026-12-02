@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quiz 1</title><link rel="stylesheet" href="../style.css"></head>
+<body><header class="head"><div class="brand"><div class="logo">Q1</div><div><h1>Module 1 Quiz</h1><p>Foundations of Computing</p></div></div></header>
+<nav class="nav"><a href="../index.html">Dashboard</a><a href="../modules/module1.html">Module 1</a></nav>
+<main class="main"><section class="panel"><h2>Interactive Quiz</h2><div id="result" class="notice">Answer all questions and submit.</div></section>
+<div class="grid3"><div class="card"><h3>Question 1</h3><p><strong>Which memory is closest to the CPU?</strong></p><label><input type="radio" name="q0" value="0"> Hard disk</label><br><label><input type="radio" name="q0" value="1"> Register</label><br><label><input type="radio" name="q0" value="2"> Optical disk</label><br><label><input type="radio" name="q0" value="3"> USB drive</label><br></div><div class="card"><h3>Question 2</h3><p><strong>Which is mainly long-term storage?</strong></p><label><input type="radio" name="q1" value="0"> RAM</label><br><label><input type="radio" name="q1" value="1"> Cache</label><br><label><input type="radio" name="q1" value="2"> SSD</label><br><label><input type="radio" name="q1" value="3"> Register</label><br></div><div class="card"><h3>Question 3</h3><p><strong>Which performs arithmetic and logical operations?</strong></p><label><input type="radio" name="q2" value="0"> ALU</label><br><label><input type="radio" name="q2" value="1"> BIOS</label><br><label><input type="radio" name="q2" value="2"> NIC</label><br><label><input type="radio" name="q2" value="3"> Power supply</label><br></div></div><p><button class="btn" onclick="grade()">Submit Quiz</button></p></main>
+<script>
+const answers=[1, 2, 0];
+function grade(){
+ let score=0;
+ answers.forEach((a,i)=>{let x=document.querySelector('input[name=q'+i+']:checked');if(x && Number(x.value)===a)score++;});
+ document.getElementById('result').innerHTML='<strong>Score: '+score+'/'+answers.length+'</strong> ('+Math.round(score/answers.length*100)+'%)';
+}
+</script></body></html>
